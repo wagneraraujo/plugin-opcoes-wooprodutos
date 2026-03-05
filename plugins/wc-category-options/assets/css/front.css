@@ -1,0 +1,103 @@
+.wcco-frontend-options {
+    margin-bottom: 25px;
+    padding: 15px;
+    background: #fcfcfc;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+}
+
+.wcco-field-group {
+    margin-bottom: 20px;
+}
+
+.wcco-field-group:last-child {
+    margin-bottom: 0;
+}
+
+.wcco-field-group>label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.wcco-select {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+.wcco-radio-group label {
+    display: block;
+    margin-bottom: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.wcco-swatches-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.wcco-swatch-label {
+    cursor: pointer;
+    position: relative;
+    border: 2px solid transparent;
+    border-radius: 100%;
+    padding: 2px;
+    transition: all 0.2s ease;
+}
+
+.wcco-swatch-radio {
+    display: none !important;
+}
+
+.wcco-swatch-image {
+    width: 60px;
+    height: 60px;
+    border-radius: 100%;
+    object-fit: cover;
+    display: block;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.wcco-swatch-text {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f1f1;
+    border-radius: 100%;
+    font-size: 13px;
+    text-align: center;
+    color: #333;
+    font-weight: 500;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Selected state */
+.wcco-swatch-radio:checked+img,
+.wcco-swatch-radio:checked+span {
+    box-shadow: 0 0 0 2px #0073aa;
+    border-color: #0073aa;
+}
+
+.wcco-swatch-selected-name {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #E31E26;
+    font-weight: 500;
+}
+
+.wcco-total-price-wrapper {
+    font-size: 18px;
+    color: #501013;
+    /* User's secondary color */
+    padding-top: 15px;
+    border-top: 1px dashed #ccc;
+}
