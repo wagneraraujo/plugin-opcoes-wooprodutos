@@ -35,4 +35,22 @@ if (in_array('woocommerce/woocommerce.php', apply_filters('active_plugins', get_
         new WC_Cat_Options_Order();
         new WC_Cat_Options_REST();
     }
+
+    // Flush rewrite rules on plugin activation
+    register_activation_hook(__FILE__, 'wc_category_options_activate');
+    function wc_category_options_activate()
+    {
+        // Initialize the REST API routes
+        wc_category_options_init();
+        
+        // Flush rewrite rules to ensure REST endpoints are registered
+        flush_rewrite_rules();
+    }
+
+    // Flush rewrite rules on plugin deactivation
+    register_deactivation_hook(__FILE__, 'wc_category_options_deactivate');
+    function wc_category_options_deactivate()
+    {
+        flush_rewrite_rules();
+    }
 }

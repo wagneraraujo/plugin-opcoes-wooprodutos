@@ -11,6 +11,10 @@ class WC_Cat_Options_Frontend
         add_action('wp_enqueue_scripts', array($this, 'enqueue_scripts'));
     }
 
+    /**
+     * Get product options based on categories
+     * Public method that can be called from REST API
+     */
     public function get_product_options($product_id)
     {
         $product_cats = wp_get_post_terms($product_id, 'product_cat', array('fields' => 'ids'));
